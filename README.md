@@ -191,8 +191,6 @@ This project is released under the MIT License.
 ## 14. Maintainer
 
 **Vishnu AS**  
-Machine Learning · Data Science · Model Engineering
-
 ---
 
 *This repository is intended to serve as a long-term academic and professional reference for classical Machine Learning systems.*
