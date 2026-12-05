@@ -1,6 +1,5 @@
 # A Systematic Repository of Classical Machine Learning Concepts and Algorithms
 
-**Author:** Vishnu AS
 **Domain:** Machine Learning (Classical)  
 **Keywords:** Supervised Learning, Unsupervised Learning, Feature Engineering, Model Evaluation, Optimization, Reproducibility
 
